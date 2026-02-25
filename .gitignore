@@ -1,0 +1,4 @@
+.vscode
+*.zip
+*.gz
+/Large Datasets/BindingDB_All_202602_tsv/*
